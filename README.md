@@ -20,7 +20,7 @@ An `Ingress` is managed by the Tailscale Operator if it uses the `tailscale` ing
 
 1. Apply the `Ingress` or HA `Ingress` resource: `kubectl apply -f ingress.yaml` or `kubectl apply -f ha-ingress.yaml`.
 
-2. The Operator will create necessary resources in your cluster, and will provision a [MagicDNS](https://tailscale.com/docs/features/magicdns) name and tls certificate for your `Ingress`. 
+2. The Operator will create the necessary resources in your cluster, and a [MagicDNS](https://tailscale.com/docs/features/magicdns) name and tls certificate will be provisioned for your `Ingress`. 
 
 3. Wait for the ADDRESS field on your ingress to be populated with its [MagicDNS](https://tailscale.com/docs/features/magicdns) name:
 ```
